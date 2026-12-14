@@ -1,3 +1,4 @@
+
 # Devipriya T P – Personal Portfolio
 
 ![React](https://img.shields.io/badge/React-19-61DAFB?style=for-the-badge&logo=react&logoColor=white)
@@ -360,3 +361,4 @@ Possible future improvements (not yet implemented):
 ## 12. License
 
 No `LICENSE` file is currently included in this repository. A license (such as the MIT License) can be added later as a `LICENSE` file in the root directory before or after publishing to GitHub.
+
